@@ -1,38 +1,71 @@
-.App {
-  text-align: center;
+:root{
+--neutral900: hsl(243, 96%, 9%);
+--neutral800: hsl(243, 27%, 20%);
+--neutral700: hsl(243, 23%, 24%);
+--neutral600: hsl(243, 23%, 30%);
+--neutral300: hsl(240, 6%, 70%);
+--neutral200: hsl(250, 6%, 84%);
+--neutral0: hsl(0, 0%, 100%);
+--orange500: hsl(28, 100%, 52%);
+--blue500: hsl(233, 67%, 56%);
+--blue700: hsl(248, 70%, 36%);
+--font-size: 18px;
+}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=Karla:ital,wght@700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.container{
+  background-color: var(--neutral800);
+  color: var(--neutral0);
   display: flex;
-  flex-direction: column;
   align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+}
+.icon-units{
+  height: 14px;
+  height: 14px;
+}
+.icon-dropdown{
+  width: 9px;
+  height: 14px;
+}
+.units{
+  background-color: var(--neutral600);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.2;
+  border-radius: 8px;
+}
+.units-list{
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  flex-direction: column;
+  align-items: start;
+  height: 241px;
+  width: 214px;
+  gap: 4px;
+  padding: 6px 8px;
+  position: absolute;
+  right: 0;
+  background-color: var(--neutral600);
+  color: var(--neutral0);
+    font-family: 'DM Sans', Medium;
+  font-size: 16px;
+  line-height: 1.2;
 }
